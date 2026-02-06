@@ -1,0 +1,4999 @@
+{
+  "source_file": "invoice_001.pdf",
+  "tokens": [
+    {
+      "text": "\"SHREE",
+      "bbox": [
+        427,
+        53,
+        468,
+        59
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GANESHY",
+      "bbox": [
+        473,
+        53,
+        529,
+        59
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "NAMH'",
+      "bbox": [
+        533,
+        53,
+        571,
+        59
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "CHANDNI",
+      "bbox": [
+        252,
+        79,
+        420,
+        98
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "SOFT",
+      "bbox": [
+        435,
+        79,
+        533,
+        98
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SERVICES",
+      "bbox": [
+        547,
+        79,
+        735,
+        98
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "SHOP",
+      "bbox": [
+        154,
+        117,
+        196,
+        125
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "NO:SHOP",
+      "bbox": [
+        201,
+        117,
+        271,
+        125
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NO:204,LA-CITADEL,NR.CNG",
+      "bbox": [
+        276,
+        117,
+        493,
+        127
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "PUMP,",
+      "bbox": [
+        500,
+        113,
+        542,
+        131
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "PARVAT",
+      "bbox": [
+        547,
+        113,
+        597,
+        131
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "PATIA,MAGOB,SURAT-395010,",
+      "bbox": [
+        613,
+        117,
+        842,
+        127
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "GSTIN:24AAKPV8888P1ZB",
+      "bbox": [
+        55,
+        132,
+        256,
+        150
+      ],
+      "page": 0,
+      "label": "SELLER_GSTIN"
+    },
+    {
+      "text": "Contact",
+      "bbox": [
+        311,
+        137,
+        369,
+        145
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": ":PHONE:(0)",
+      "bbox": [
+        374,
+        137,
+        462,
+        147
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "0261-3500700,72650-77709",
+      "bbox": [
+        468,
+        137,
+        688,
+        147
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "PAN",
+      "bbox": [
+        799,
+        137,
+        828,
+        145
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        836,
+        139,
+        838,
+        145
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "AAKPV8888P",
+      "bbox": [
+        844,
+        137,
+        943,
+        145
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "QUATATION",
+      "bbox": [
+        368,
+        156,
+        490,
+        169
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(NOT",
+      "bbox": [
+        498,
+        155,
+        551,
+        169
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "A",
+      "bbox": [
+        557,
+        156,
+        570,
+        166
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BILL)",
+      "bbox": [
+        578,
+        155,
+        631,
+        169
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "M/s.",
+      "bbox": [
+        56,
+        176,
+        86,
+        185
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "UNITY",
+      "bbox": [
+        104,
+        175,
+        169,
+        185
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "FASHION",
+      "bbox": [
+        177,
+        175,
+        269,
+        186
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "Invoice",
+      "bbox": [
+        680,
+        178,
+        733,
+        187
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Detail:",
+      "bbox": [
+        740,
+        177,
+        786,
+        187
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "PLOT",
+      "bbox": [
+        102,
+        197,
+        145,
+        206
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "NO",
+      "bbox": [
+        151,
+        197,
+        174,
+        206
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "F-340/341/342",
+      "bbox": [
+        181,
+        197,
+        288,
+        206
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GROUND",
+      "bbox": [
+        295,
+        197,
+        368,
+        206
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "FLOOR",
+      "bbox": [
+        375,
+        197,
+        432,
+        206
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "LAXMI",
+      "bbox": [
+        438,
+        197,
+        486,
+        206
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "TEX",
+      "bbox": [
+        493,
+        197,
+        525,
+        206
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Bill",
+      "bbox": [
+        683,
+        196,
+        712,
+        207
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "No:QT/1142",
+      "bbox": [
+        721,
+        196,
+        846,
+        210
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "K",
+      "bbox": [
+        135,
+        210,
+        145,
+        219
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PARKORSHINIGIDG",
+      "bbox": [
+        102,
+        210,
+        261,
+        219
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "Bill",
+      "bbox": [
+        681,
+        218,
+        701,
+        228
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        709,
+        219,
+        743,
+        228
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ":01/11/2025",
+      "bbox": [
+        750,
+        218,
+        840,
+        230
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Phone",
+      "bbox": [
+        102,
+        242,
+        152,
+        251
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        159,
+        244,
+        162,
+        251
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "8000240540",
+      "bbox": [
+        169,
+        242,
+        260,
+        251
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "GSTIN",
+      "bbox": [
+        102,
+        279,
+        152,
+        287
+      ],
+      "page": 0,
+      "label": "SELLER_GSTIN"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        160,
+        281,
+        162,
+        287
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24AAHFU1011C1ZY",
+      "bbox": [
+        169,
+        279,
+        326,
+        287
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Sr.",
+      "bbox": [
+        55,
+        298,
+        73,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        83,
+        297,
+        90,
+        310
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Description",
+      "bbox": [
+        94,
+        298,
+        175,
+        308
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Quantity",
+      "bbox": [
+        749,
+        297,
+        814,
+        310
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "AMOUNT",
+      "bbox": [
+        857,
+        298,
+        925,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        56,
+        315,
+        61,
+        324
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "PROFESSIONAL",
+      "bbox": [
+        94,
+        316,
+        180,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SERVICE",
+      "bbox": [
+        184,
+        316,
+        232,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "RENDER",
+      "bbox": [
+        238,
+        316,
+        283,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "AS",
+      "bbox": [
+        287,
+        316,
+        302,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "UNDER",
+      "bbox": [
+        307,
+        316,
+        347,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        352,
+        318,
+        354,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SUPPORT",
+      "bbox": [
+        360,
+        316,
+        412,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        417,
+        316,
+        426,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "UPDATION",
+      "bbox": [
+        431,
+        316,
+        489,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CHARGES",
+      "bbox": [
+        495,
+        316,
+        548,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "OF",
+      "bbox": [
+        553,
+        316,
+        568,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "FAS",
+      "bbox": [
+        574,
+        316,
+        594,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SOFTWARE",
+      "bbox": [
+        599,
+        316,
+        662,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "FROM",
+      "bbox": [
+        667,
+        316,
+        698,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1.000",
+      "bbox": [
+        790,
+        316,
+        825,
+        324
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3000.00",
+      "bbox": [
+        892,
+        316,
+        944,
+        324
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        55,
+        332,
+        63,
+        340
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "MOBILE",
+      "bbox": [
+        94,
+        333,
+        145,
+        342
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "APP.CHARGE",
+      "bbox": [
+        151,
+        333,
+        235,
+        342
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        242,
+        333,
+        247,
+        342
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "YEAR",
+      "bbox": [
+        253,
+        333,
+        288,
+        342
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1.000",
+      "bbox": [
+        790,
+        333,
+        825,
+        342
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1500.00",
+      "bbox": [
+        893,
+        333,
+        944,
+        342
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "Taxable",
+      "bbox": [
+        708,
+        520,
+        767,
+        528
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        772,
+        520,
+        830,
+        528
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        836,
+        522,
+        838,
+        528
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "4500.00",
+      "bbox": [
+        886,
+        519,
+        946,
+        528
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "Cgst@",
+      "bbox": [
+        708,
+        536,
+        764,
+        547
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "9.00%",
+      "bbox": [
+        770,
+        536,
+        816,
+        544
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        837,
+        538,
+        839,
+        544
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "405.00",
+      "bbox": [
+        896,
+        536,
+        946,
+        545
+      ],
+      "page": 0,
+      "label": "SGST_AMOUNT"
+    },
+    {
+      "text": "Sgst",
+      "bbox": [
+        708,
+        552,
+        741,
+        563
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "@",
+      "bbox": [
+        747,
+        552,
+        762,
+        564
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "9.00%",
+      "bbox": [
+        769,
+        552,
+        815,
+        561
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        837,
+        555,
+        839,
+        561
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "405.00",
+      "bbox": [
+        896,
+        553,
+        946,
+        561
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Net",
+      "bbox": [
+        709,
+        572,
+        735,
+        581
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        740,
+        572,
+        804,
+        581
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "5310.00",
+      "bbox": [
+        885,
+        572,
+        944,
+        581
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "TERMS",
+      "bbox": [
+        74,
+        602,
+        125,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        131,
+        602,
+        142,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CONDITIONS:",
+      "bbox": [
+        148,
+        602,
+        245,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SOFTWARE",
+      "bbox": [
+        252,
+        602,
+        337,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SERVICE",
+      "bbox": [
+        344,
+        602,
+        408,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "WILL",
+      "bbox": [
+        414,
+        602,
+        450,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BE",
+      "bbox": [
+        457,
+        602,
+        476,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PROVIDED",
+      "bbox": [
+        483,
+        602,
+        559,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "VIA",
+      "bbox": [
+        565,
+        602,
+        590,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "ONLINE",
+      "bbox": [
+        596,
+        602,
+        651,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "MEDIUM",
+      "bbox": [
+        658,
+        602,
+        717,
+        610
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "ONLY",
+      "bbox": [
+        723,
+        602,
+        764,
+        610
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        71,
+        619,
+        79,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        85,
+        619,
+        88,
+        625
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "Year",
+      "bbox": [
+        94,
+        619,
+        117,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "service",
+      "bbox": [
+        122,
+        619,
+        159,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        163,
+        619,
+        171,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "included",
+      "bbox": [
+        176,
+        619,
+        218,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        223,
+        619,
+        230,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "this",
+      "bbox": [
+        235,
+        619,
+        253,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "bill.",
+      "bbox": [
+        258,
+        619,
+        273,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Development",
+      "bbox": [
+        279,
+        619,
+        347,
+        626
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "shoud",
+      "bbox": [
+        351,
+        619,
+        382,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        387,
+        619,
+        399,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "base",
+      "bbox": [
+        404,
+        619,
+        429,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "on",
+      "bbox": [
+        433,
+        620,
+        445,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        450,
+        619,
+        493,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "category.All",
+      "bbox": [
+        498,
+        619,
+        558,
+        626
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "right",
+      "bbox": [
+        562,
+        619,
+        585,
+        626
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "reserved",
+      "bbox": [
+        589,
+        619,
+        634,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        639,
+        619,
+        652,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "development",
+      "bbox": [
+        657,
+        619,
+        723,
+        626
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        727,
+        619,
+        737,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        741,
+        619,
+        785,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        789,
+        619,
+        801,
+        626
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        805,
+        619,
+        821,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "owner.",
+      "bbox": [
+        825,
+        620,
+        859,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        70,
+        628,
+        79,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "We",
+      "bbox": [
+        84,
+        628,
+        100,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "offers",
+      "bbox": [
+        105,
+        628,
+        133,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "limited",
+      "bbox": [
+        139,
+        628,
+        170,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "support",
+      "bbox": [
+        175,
+        629,
+        214,
+        636
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        219,
+        628,
+        226,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        231,
+        628,
+        247,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "existing",
+      "bbox": [
+        251,
+        628,
+        290,
+        636
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        295,
+        628,
+        339,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        343,
+        628,
+        357,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        361,
+        628,
+        377,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "period",
+      "bbox": [
+        382,
+        628,
+        412,
+        636
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "mentioned",
+      "bbox": [
+        418,
+        628,
+        470,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "above",
+      "bbox": [
+        475,
+        628,
+        507,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "which",
+      "bbox": [
+        511,
+        628,
+        541,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "does",
+      "bbox": [
+        545,
+        628,
+        570,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "not",
+      "bbox": [
+        575,
+        629,
+        590,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "include",
+      "bbox": [
+        595,
+        628,
+        631,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        636,
+        630,
+        654,
+        636
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "change/reports",
+      "bbox": [
+        659,
+        628,
+        736,
+        636
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "needed",
+      "bbox": [
+        741,
+        628,
+        778,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        784,
+        628,
+        793,
+        634
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "asked",
+      "bbox": [
+        73,
+        638,
+        103,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        109,
+        638,
+        120,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        125,
+        638,
+        141,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "customer",
+      "bbox": [
+        145,
+        638,
+        193,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        198,
+        638,
+        206,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        211,
+        638,
+        226,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software.,We",
+      "bbox": [
+        230,
+        638,
+        298,
+        645
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "may",
+      "bbox": [
+        303,
+        640,
+        324,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "update",
+      "bbox": [
+        329,
+        638,
+        363,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "program",
+      "bbox": [
+        368,
+        640,
+        411,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "or",
+      "bbox": [
+        415,
+        640,
+        426,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "rectify",
+      "bbox": [
+        431,
+        638,
+        461,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        466,
+        640,
+        484,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "errors",
+      "bbox": [
+        488,
+        640,
+        518,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "when",
+      "bbox": [
+        523,
+        638,
+        550,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "reported",
+      "bbox": [
+        555,
+        638,
+        597,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "which",
+      "bbox": [
+        602,
+        638,
+        631,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        636,
+        640,
+        652,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "found",
+      "bbox": [
+        657,
+        638,
+        685,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "while",
+      "bbox": [
+        690,
+        638,
+        716,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "using",
+      "bbox": [
+        721,
+        638,
+        747,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        752,
+        638,
+        768,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "existing",
+      "bbox": [
+        772,
+        638,
+        811,
+        646
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software.",
+      "bbox": [
+        816,
+        638,
+        862,
+        644
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3.",
+      "bbox": [
+        70,
+        647,
+        79,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "We",
+      "bbox": [
+        84,
+        647,
+        100,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        105,
+        649,
+        122,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "not",
+      "bbox": [
+        126,
+        648,
+        142,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "responsible",
+      "bbox": [
+        146,
+        647,
+        205,
+        655
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        209,
+        647,
+        223,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "errors",
+      "bbox": [
+        227,
+        649,
+        258,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "caused",
+      "bbox": [
+        262,
+        647,
+        299,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        305,
+        648,
+        316,
+        655
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "VIRUS,Data",
+      "bbox": [
+        321,
+        647,
+        383,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Currupted,",
+      "bbox": [
+        388,
+        647,
+        442,
+        655
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "IMPROPER",
+      "bbox": [
+        448,
+        647,
+        509,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "HARDWARE/LAN",
+      "bbox": [
+        514,
+        647,
+        606,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "setting",
+      "bbox": [
+        611,
+        647,
+        645,
+        655
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "or",
+      "bbox": [
+        649,
+        649,
+        660,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        664,
+        649,
+        682,
+        655
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "other",
+      "bbox": [
+        687,
+        647,
+        713,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "cause",
+      "bbox": [
+        717,
+        649,
+        749,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "not",
+      "bbox": [
+        753,
+        648,
+        769,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "related",
+      "bbox": [
+        773,
+        647,
+        808,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        812,
+        648,
+        822,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "us.",
+      "bbox": [
+        827,
+        649,
+        840,
+        654
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "4.",
+      "bbox": [
+        70,
+        657,
+        79,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "If",
+      "bbox": [
+        84,
+        657,
+        90,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "required",
+      "bbox": [
+        94,
+        657,
+        136,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        141,
+        657,
+        152,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        157,
+        657,
+        172,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "customer,",
+      "bbox": [
+        177,
+        657,
+        227,
+        664
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "seven",
+      "bbox": [
+        232,
+        658,
+        262,
+        663
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "days",
+      "bbox": [
+        267,
+        657,
+        292,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "training",
+      "bbox": [
+        296,
+        657,
+        333,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "may",
+      "bbox": [
+        339,
+        658,
+        360,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        365,
+        657,
+        377,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "given",
+      "bbox": [
+        381,
+        657,
+        408,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        412,
+        657,
+        422,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "only",
+      "bbox": [
+        426,
+        657,
+        447,
+        665
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "one",
+      "bbox": [
+        452,
+        658,
+        470,
+        663
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "operator",
+      "bbox": [
+        475,
+        657,
+        518,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "regarding",
+      "bbox": [
+        523,
+        657,
+        571,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        575,
+        657,
+        591,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "operations",
+      "bbox": [
+        596,
+        657,
+        649,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        654,
+        657,
+        664,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        668,
+        657,
+        683,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        688,
+        657,
+        732,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "at",
+      "bbox": [
+        736,
+        657,
+        745,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "our",
+      "bbox": [
+        750,
+        658,
+        766,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "OFFICE",
+      "bbox": [
+        770,
+        657,
+        813,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "only",
+      "bbox": [
+        818,
+        657,
+        838,
+        665
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "during",
+      "bbox": [
+        843,
+        657,
+        874,
+        665
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        879,
+        657,
+        894,
+        663
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "above",
+      "bbox": [
+        70,
+        666,
+        101,
+        672
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "mentioned",
+      "bbox": [
+        105,
+        666,
+        158,
+        672
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "period.",
+      "bbox": [
+        163,
+        666,
+        197,
+        674
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "5.",
+      "bbox": [
+        70,
+        676,
+        79,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "We",
+      "bbox": [
+        84,
+        676,
+        100,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        105,
+        678,
+        121,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "not",
+      "bbox": [
+        126,
+        677,
+        142,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "liable",
+      "bbox": [
+        146,
+        676,
+        172,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        177,
+        676,
+        185,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        189,
+        678,
+        207,
+        684
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "manner",
+      "bbox": [
+        212,
+        678,
+        251,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "whatsoever",
+      "bbox": [
+        255,
+        676,
+        315,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        319,
+        676,
+        333,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        337,
+        678,
+        356,
+        684
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "direct/indirect",
+      "bbox": [
+        360,
+        676,
+        429,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "loss",
+      "bbox": [
+        434,
+        676,
+        454,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "or",
+      "bbox": [
+        458,
+        678,
+        469,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "consequence",
+      "bbox": [
+        473,
+        678,
+        542,
+        684
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "or",
+      "bbox": [
+        547,
+        678,
+        556,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "anything",
+      "bbox": [
+        561,
+        676,
+        603,
+        684
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "whatsoever,",
+      "bbox": [
+        608,
+        676,
+        670,
+        683
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "occuring",
+      "bbox": [
+        675,
+        676,
+        718,
+        684
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "due",
+      "bbox": [
+        723,
+        676,
+        742,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        746,
+        677,
+        756,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "use",
+      "bbox": [
+        761,
+        678,
+        779,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        783,
+        676,
+        793,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        796,
+        676,
+        812,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        817,
+        676,
+        860,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "or",
+      "bbox": [
+        865,
+        678,
+        875,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        879,
+        676,
+        895,
+        682
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "reports",
+      "bbox": [
+        70,
+        686,
+        106,
+        693
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "obtained",
+      "bbox": [
+        110,
+        686,
+        153,
+        692
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "from",
+      "bbox": [
+        157,
+        686,
+        180,
+        692
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "our",
+      "bbox": [
+        184,
+        687,
+        201,
+        692
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software.",
+      "bbox": [
+        204,
+        686,
+        250,
+        692
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "6.",
+      "bbox": [
+        70,
+        695,
+        79,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "You",
+      "bbox": [
+        84,
+        695,
+        102,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(user)",
+      "bbox": [
+        107,
+        696,
+        137,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        142,
+        697,
+        159,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "solely",
+      "bbox": [
+        163,
+        695,
+        192,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "responsible",
+      "bbox": [
+        197,
+        695,
+        256,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        260,
+        695,
+        274,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "termining",
+      "bbox": [
+        278,
+        695,
+        325,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "whether",
+      "bbox": [
+        330,
+        696,
+        371,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        375,
+        696,
+        391,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        396,
+        695,
+        439,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        444,
+        697,
+        451,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "appropriate",
+      "bbox": [
+        456,
+        696,
+        515,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        519,
+        696,
+        527,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "your",
+      "bbox": [
+        532,
+        697,
+        555,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "specific",
+      "bbox": [
+        559,
+        695,
+        597,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "situation",
+      "bbox": [
+        602,
+        695,
+        645,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        649,
+        696,
+        659,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "achieve",
+      "bbox": [
+        663,
+        696,
+        703,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "your",
+      "bbox": [
+        707,
+        697,
+        730,
+        703
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "intended",
+      "bbox": [
+        735,
+        695,
+        778,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "results.",
+      "bbox": [
+        783,
+        695,
+        819,
+        702
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "7.",
+      "bbox": [
+        70,
+        705,
+        79,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        84,
+        705,
+        103,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        108,
+        705,
+        123,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "discontinuation",
+      "bbox": [
+        128,
+        705,
+        204,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        209,
+        705,
+        219,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        223,
+        705,
+        238,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software,the",
+      "bbox": [
+        243,
+        705,
+        306,
+        712
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "customer",
+      "bbox": [
+        310,
+        705,
+        358,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "has",
+      "bbox": [
+        363,
+        705,
+        380,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        385,
+        705,
+        394,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "pay",
+      "bbox": [
+        399,
+        706,
+        417,
+        713
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "a",
+      "bbox": [
+        422,
+        706,
+        427,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "last",
+      "bbox": [
+        432,
+        705,
+        449,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "AMC",
+      "bbox": [
+        454,
+        705,
+        479,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "as",
+      "bbox": [
+        484,
+        706,
+        495,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "a",
+      "bbox": [
+        500,
+        706,
+        506,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "clousure",
+      "bbox": [
+        510,
+        705,
+        554,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "payment",
+      "bbox": [
+        559,
+        705,
+        602,
+        713
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        607,
+        705,
+        620,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        625,
+        706,
+        643,
+        713
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "kind",
+      "bbox": [
+        648,
+        705,
+        668,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        672,
+        705,
+        682,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        686,
+        705,
+        730,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "related",
+      "bbox": [
+        735,
+        705,
+        769,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "services",
+      "bbox": [
+        773,
+        705,
+        816,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "8.",
+      "bbox": [
+        70,
+        714,
+        79,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "The",
+      "bbox": [
+        84,
+        714,
+        103,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        108,
+        714,
+        151,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "purchased",
+      "bbox": [
+        156,
+        714,
+        210,
+        722
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        215,
+        714,
+        226,
+        722
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "you",
+      "bbox": [
+        230,
+        716,
+        249,
+        722
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        254,
+        714,
+        261,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "a",
+      "bbox": [
+        266,
+        716,
+        271,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "packaged",
+      "bbox": [
+        276,
+        714,
+        326,
+        722
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        330,
+        714,
+        374,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        379,
+        714,
+        399,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "fixed",
+      "bbox": [
+        403,
+        714,
+        427,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "features",
+      "bbox": [
+        431,
+        714,
+        473,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        478,
+        714,
+        486,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "which",
+      "bbox": [
+        490,
+        714,
+        519,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "we",
+      "bbox": [
+        524,
+        716,
+        538,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "are",
+      "bbox": [
+        542,
+        716,
+        559,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "not",
+      "bbox": [
+        564,
+        715,
+        579,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "binded",
+      "bbox": [
+        584,
+        714,
+        617,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "whatsoever",
+      "bbox": [
+        622,
+        714,
+        681,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        686,
+        714,
+        697,
+        722
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        702,
+        716,
+        720,
+        722
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "means",
+      "bbox": [
+        725,
+        716,
+        759,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        764,
+        716,
+        772,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "you",
+      "bbox": [
+        776,
+        716,
+        795,
+        722
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        799,
+        714,
+        813,
+        720
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "changing/adding/deleteting",
+      "bbox": [
+        70,
+        724,
+        207,
+        731
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "any",
+      "bbox": [
+        212,
+        725,
+        230,
+        731
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        235,
+        724,
+        244,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        248,
+        724,
+        264,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "features",
+      "bbox": [
+        268,
+        724,
+        310,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        314,
+        724,
+        324,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        328,
+        724,
+        344,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        348,
+        724,
+        391,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "with",
+      "bbox": [
+        396,
+        724,
+        415,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "or",
+      "bbox": [
+        420,
+        725,
+        431,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "without",
+      "bbox": [
+        434,
+        724,
+        471,
+        730
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "charges.",
+      "bbox": [
+        475,
+        724,
+        519,
+        731
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "9.",
+      "bbox": [
+        70,
+        734,
+        79,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Charges",
+      "bbox": [
+        84,
+        734,
+        126,
+        741
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "mentioned",
+      "bbox": [
+        131,
+        734,
+        184,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "above",
+      "bbox": [
+        189,
+        734,
+        220,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        224,
+        734,
+        231,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "for",
+      "bbox": [
+        235,
+        734,
+        249,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "use",
+      "bbox": [
+        253,
+        735,
+        271,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        275,
+        734,
+        285,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        288,
+        734,
+        332,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        336,
+        734,
+        344,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "one",
+      "bbox": [
+        348,
+        735,
+        367,
+        740
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "computer",
+      "bbox": [
+        371,
+        734,
+        420,
+        741
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "only.",
+      "bbox": [
+        423,
+        734,
+        446,
+        741
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "10.",
+      "bbox": [
+        71,
+        743,
+        85,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Support",
+      "bbox": [
+        90,
+        743,
+        131,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "regarding",
+      "bbox": [
+        135,
+        743,
+        183,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "our",
+      "bbox": [
+        188,
+        745,
+        204,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "software",
+      "bbox": [
+        209,
+        743,
+        253,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "will",
+      "bbox": [
+        257,
+        743,
+        272,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        277,
+        743,
+        289,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "provided",
+      "bbox": [
+        294,
+        743,
+        337,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "only",
+      "bbox": [
+        342,
+        743,
+        363,
+        751
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "during",
+      "bbox": [
+        368,
+        743,
+        399,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "office",
+      "bbox": [
+        404,
+        743,
+        431,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "hours",
+      "bbox": [
+        435,
+        743,
+        464,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(currently",
+      "bbox": [
+        469,
+        743,
+        517,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "11am",
+      "bbox": [
+        522,
+        743,
+        549,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "-6pm)",
+      "bbox": [
+        554,
+        743,
+        584,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "in",
+      "bbox": [
+        589,
+        743,
+        596,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "working",
+      "bbox": [
+        601,
+        743,
+        641,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "days",
+      "bbox": [
+        646,
+        743,
+        670,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "whatsoever",
+      "bbox": [
+        674,
+        743,
+        734,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        739,
+        743,
+        751,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        755,
+        743,
+        771,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "case.",
+      "bbox": [
+        776,
+        745,
+        802,
+        749
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "11.",
+      "bbox": [
+        71,
+        752,
+        84,
+        759
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Cheque/DD/PO",
+      "bbox": [
+        89,
+        752,
+        169,
+        761
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Return",
+      "bbox": [
+        174,
+        752,
+        207,
+        759
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "charges",
+      "bbox": [
+        212,
+        753,
+        253,
+        761
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "will",
+      "bbox": [
+        257,
+        753,
+        272,
+        759
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        277,
+        753,
+        289,
+        759
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "collected",
+      "bbox": [
+        293,
+        753,
+        338,
+        759
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Rs.250",
+      "bbox": [
+        343,
+        752,
+        379,
+        759
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "per",
+      "bbox": [
+        383,
+        754,
+        400,
+        761
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "bounce.",
+      "bbox": [
+        404,
+        753,
+        444,
+        759
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "12.Subject",
+      "bbox": [
+        71,
+        762,
+        125,
+        770
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "to",
+      "bbox": [
+        128,
+        762,
+        137,
+        768
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Surat",
+      "bbox": [
+        142,
+        762,
+        169,
+        768
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Jurisdiction",
+      "bbox": [
+        172,
+        762,
+        230,
+        768
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "only.",
+      "bbox": [
+        234,
+        762,
+        256,
+        770
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "13.No",
+      "bbox": [
+        71,
+        772,
+        100,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "complaints",
+      "bbox": [
+        105,
+        772,
+        160,
+        779
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "will",
+      "bbox": [
+        164,
+        772,
+        179,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "be",
+      "bbox": [
+        184,
+        772,
+        196,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "entertained",
+      "bbox": [
+        200,
+        772,
+        258,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "if",
+      "bbox": [
+        262,
+        772,
+        268,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        272,
+        772,
+        287,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "payment",
+      "bbox": [
+        292,
+        772,
+        336,
+        779
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        340,
+        773,
+        348,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "not",
+      "bbox": [
+        353,
+        772,
+        368,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "received",
+      "bbox": [
+        373,
+        772,
+        416,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "within",
+      "bbox": [
+        420,
+        772,
+        449,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "7",
+      "bbox": [
+        454,
+        772,
+        460,
+        778
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "days",
+      "bbox": [
+        464,
+        772,
+        489,
+        779
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "from",
+      "bbox": [
+        493,
+        772,
+        516,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "the",
+      "bbox": [
+        520,
+        772,
+        536,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "date",
+      "bbox": [
+        540,
+        772,
+        562,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        567,
+        772,
+        576,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "bill.",
+      "bbox": [
+        581,
+        772,
+        596,
+        778
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "14.E.&80.E",
+      "bbox": [
+        71,
+        781,
+        137,
+        787
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        69,
+        796,
+        109,
+        805
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Detail",
+      "bbox": [
+        115,
+        796,
+        159,
+        805
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Make",
+      "bbox": [
+        166,
+        796,
+        206,
+        805
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Payment",
+      "bbox": [
+        213,
+        796,
+        282,
+        808
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        288,
+        796,
+        306,
+        808
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NEFT",
+      "bbox": [
+        312,
+        796,
+        356,
+        805
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        69,
+        810,
+        109,
+        819
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Name:",
+      "bbox": [
+        115,
+        810,
+        188,
+        819
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "HDFC",
+      "bbox": [
+        195,
+        810,
+        240,
+        819
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BANK",
+      "bbox": [
+        247,
+        810,
+        294,
+        819
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Alc",
+      "bbox": [
+        68,
+        824,
+        94,
+        832
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        100,
+        824,
+        121,
+        832
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        181,
+        826,
+        184,
+        832
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "59220000077713",
+      "bbox": [
+        191,
+        824,
+        319,
+        832
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "IFSC",
+      "bbox": [
+        69,
+        837,
+        106,
+        846
+      ],
+      "page": 0,
+      "label": "IFSC_CODE"
+    },
+    {
+      "text": "Code",
+      "bbox": [
+        113,
+        837,
+        154,
+        846
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "—:",
+      "bbox": [
+        185,
+        840,
+        187,
+        846
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "HDFC0001684",
+      "bbox": [
+        195,
+        837,
+        305,
+        846
+      ],
+      "page": 0,
+      "label": "IFSC_CODE"
+    },
+    {
+      "text": "Branch",
+      "bbox": [
+        69,
+        851,
+        125,
+        860
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Name",
+      "bbox": [
+        132,
+        851,
+        176,
+        860
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        188,
+        854,
+        191,
+        860
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PUNA",
+      "bbox": [
+        198,
+        851,
+        244,
+        860
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "KUMBHARIYA-SURAT-",
+      "bbox": [
+        249,
+        851,
+        429,
+        860
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "395010",
+      "bbox": [
+        69,
+        865,
+        123,
+        873
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "upi:/pay?pa=chandnisoftware-4@okhdfcbank&pn=YourName&am=5310&cu=INR",
+      "bbox": [
+        405,
+        882,
+        689,
+        891
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Scan",
+      "bbox": [
+        464,
+        899,
+        500,
+        908
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Qr",
+      "bbox": [
+        507,
+        899,
+        525,
+        908
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "For",
+      "bbox": [
+        531,
+        899,
+        555,
+        908
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Quick",
+      "bbox": [
+        561,
+        899,
+        603,
+        908
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Pay",
+      "bbox": [
+        609,
+        899,
+        637,
+        910
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "For",
+      "bbox": [
+        668,
+        898,
+        695,
+        907
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CHANDNI",
+      "bbox": [
+        700,
+        898,
+        775,
+        907
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SOFT",
+      "bbox": [
+        782,
+        898,
+        827,
+        907
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SERVICES",
+      "bbox": [
+        833,
+        898,
+        917,
+        907
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Signature",
+      "bbox": [
+        691,
+        940,
+        761,
+        951
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        767,
+        940,
+        781,
+        949
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "authorised",
+      "bbox": [
+        787,
+        940,
+        863,
+        949
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "person",
+      "bbox": [
+        870,
+        942,
+        919,
+        951
+      ],
+      "page": 0,
+      "label": "O"
+    }
+  ]
+}

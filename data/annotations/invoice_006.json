@@ -1,0 +1,3063 @@
+{
+  "source_file": "invoice_006.pdf",
+  "tokens": [
+    {
+      "text": "!!",
+      "bbox": [
+        380,
+        22,
+        388,
+        30
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SHREE",
+      "bbox": [
+        394,
+        22,
+        438,
+        30
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GANESHAYA",
+      "bbox": [
+        443,
+        22,
+        527,
+        30
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NAMAHA",
+      "bbox": [
+        532,
+        22,
+        591,
+        30
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "!!",
+      "bbox": [
+        597,
+        22,
+        606,
+        30
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BHAVANI",
+      "bbox": [
+        351,
+        37,
+        482,
+        55
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "MILL",
+      "bbox": [
+        495,
+        37,
+        565,
+        55
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "DECA",
+      "bbox": [
+        579,
+        37,
+        659,
+        55
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "SY",
+      "bbox": [
+        292,
+        60,
+        307,
+        67
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NO",
+      "bbox": [
+        313,
+        60,
+        331,
+        67
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "416/C-1,2,3,BLOCK",
+      "bbox": [
+        336,
+        60,
+        467,
+        69
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        472,
+        60,
+        478,
+        67
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "PRABHUNIVAS",
+      "bbox": [
+        489,
+        60,
+        580,
+        67
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "RESHAMWALA",
+      "bbox": [
+        586,
+        60,
+        675,
+        67
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "COMPOUND,",
+      "bbox": [
+        356,
+        70,
+        432,
+        85
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "VASTADEVD!",
+      "bbox": [
+        440,
+        70,
+        515,
+        85
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "ROAD",
+      "bbox": [
+        522,
+        72,
+        557,
+        80
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "SURAT",
+      "bbox": [
+        563,
+        72,
+        606,
+        80
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "GST",
+      "bbox": [
+        52,
+        94,
+        78,
+        102
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "No.:",
+      "bbox": [
+        84,
+        94,
+        110,
+        102
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24BKAPS7988A1ZY",
+      "bbox": [
+        117,
+        94,
+        246,
+        102
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BHAVANIMILLDECA98799@GMAIL.COM",
+      "bbox": [
+        321,
+        94,
+        571,
+        103
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(MO)",
+      "bbox": [
+        577,
+        94,
+        607,
+        104
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        613,
+        97,
+        616,
+        102
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "9979717795",
+      "bbox": [
+        623,
+        94,
+        701,
+        102
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "PAN",
+      "bbox": [
+        828,
+        94,
+        857,
+        102
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        864,
+        96,
+        866,
+        102
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BKAPS7988A",
+      "bbox": [
+        872,
+        94,
+        965,
+        102
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "JOBWORK",
+      "bbox": [
+        446,
+        111,
+        516,
+        119
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "INVOICE",
+      "bbox": [
+        522,
+        111,
+        575,
+        119
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Detail",
+      "bbox": [
+        59,
+        129,
+        94,
+        135
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "Of",
+      "bbox": [
+        99,
+        129,
+        112,
+        135
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Receivers/Billed",
+      "bbox": [
+        117,
+        129,
+        214,
+        135
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "To.",
+      "bbox": [
+        218,
+        129,
+        235,
+        135
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Del.",
+      "bbox": [
+        410,
+        125,
+        432,
+        139
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(Detail",
+      "bbox": [
+        435,
+        125,
+        474,
+        139
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        479,
+        129,
+        490,
+        135
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Consignee)",
+      "bbox": [
+        495,
+        129,
+        560,
+        138
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Invoice",
+      "bbox": [
+        733,
+        128,
+        785,
+        136
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Detail:",
+      "bbox": [
+        792,
+        127,
+        839,
+        136
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "JINESHWAR",
+      "bbox": [
+        57,
+        144,
+        147,
+        152
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "FASHION",
+      "bbox": [
+        153,
+        144,
+        218,
+        152
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "JINESHWAR",
+      "bbox": [
+        407,
+        144,
+        498,
+        153
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "FASHION",
+      "bbox": [
+        503,
+        144,
+        568,
+        153
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Invoice",
+      "bbox": [
+        733,
+        142,
+        785,
+        151
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "No:",
+      "bbox": [
+        792,
+        142,
+        833,
+        151
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "813",
+      "bbox": [
+        841,
+        142,
+        868,
+        151
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "SHOP",
+      "bbox": [
+        59,
+        163,
+        94,
+        171
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "NO.20",
+      "bbox": [
+        100,
+        163,
+        140,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GROUND",
+      "bbox": [
+        145,
+        163,
+        202,
+        171
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "FLOOR",
+      "bbox": [
+        208,
+        163,
+        252,
+        171
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "RADHAKRISHNA",
+      "bbox": [
+        258,
+        163,
+        360,
+        171
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "SHOP",
+      "bbox": [
+        410,
+        163,
+        444,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NO.20",
+      "bbox": [
+        451,
+        163,
+        490,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GROUND",
+      "bbox": [
+        496,
+        163,
+        553,
+        171
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "FLOOR",
+      "bbox": [
+        559,
+        163,
+        602,
+        171
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        733,
+        158,
+        767,
+        167
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "+",
+      "bbox": [
+        830,
+        160,
+        833,
+        167
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "05/05/2025",
+      "bbox": [
+        840,
+        158,
+        927,
+        167
+      ],
+      "page": 0,
+      "label": "INVOICE_DATE"
+    },
+    {
+      "text": "LOGISTIC",
+      "bbox": [
+        60,
+        175,
+        118,
+        183
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "PARK-B",
+      "bbox": [
+        125,
+        175,
+        172,
+        183
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SAROLI",
+      "bbox": [
+        177,
+        175,
+        223,
+        183
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "SURAT",
+      "bbox": [
+        229,
+        175,
+        272,
+        183
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "GUJARAT",
+      "bbox": [
+        275,
+        175,
+        337,
+        183
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "RADHAKRISHNA",
+      "bbox": [
+        411,
+        175,
+        513,
+        183
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "LOGISTIC",
+      "bbox": [
+        518,
+        175,
+        576,
+        183
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "PARK-B",
+      "bbox": [
+        583,
+        175,
+        630,
+        183
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "SAROLI",
+      "bbox": [
+        636,
+        175,
+        681,
+        183
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Agent",
+      "bbox": [
+        732,
+        172,
+        775,
+        183
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "SURAT",
+      "bbox": [
+        59,
+        188,
+        102,
+        195
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "SURAT",
+      "bbox": [
+        410,
+        188,
+        451,
+        195
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GUJARAT",
+      "bbox": [
+        460,
+        188,
+        518,
+        195
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SURAT",
+      "bbox": [
+        527,
+        188,
+        570,
+        195
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "GSTIN",
+      "bbox": [
+        60,
+        209,
+        101,
+        218
+      ],
+      "page": 0,
+      "label": "SELLER_GSTIN"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        109,
+        212,
+        111,
+        218
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24AFRPD7999D1ZZ",
+      "bbox": [
+        119,
+        209,
+        256,
+        218
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GSTIN",
+      "bbox": [
+        411,
+        209,
+        451,
+        218
+      ],
+      "page": 0,
+      "label": "SELLER_GSTIN"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        460,
+        212,
+        462,
+        218
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24AFRPD7999D1ZZ",
+      "bbox": [
+        469,
+        209,
+        607,
+        218
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "HSN",
+      "bbox": [
+        732,
+        209,
+        764,
+        218
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Code",
+      "bbox": [
+        772,
+        209,
+        814,
+        218
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        821,
+        211,
+        824,
+        219
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "9988",
+      "bbox": [
+        833,
+        209,
+        874,
+        218
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "sr.",
+      "bbox": [
+        55,
+        237,
+        73,
+        245
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        80,
+        230,
+        85,
+        249
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Description",
+      "bbox": [
+        88,
+        237,
+        167,
+        247
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        173,
+        237,
+        187,
+        244
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Goods",
+      "bbox": [
+        192,
+        236,
+        233,
+        244
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        343,
+        227,
+        344,
+        254
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "baled",
+      "bbox": [
+        357,
+        230,
+        399,
+        251
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "Lot",
+      "bbox": [
+        423,
+        237,
+        444,
+        244
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        451,
+        237,
+        467,
+        244
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        475,
+        230,
+        480,
+        252
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "ote",
+      "bbox": [
+        487,
+        232,
+        536,
+        250
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        544,
+        230,
+        552,
+        252
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Taka",
+      "bbox": [
+        556,
+        236,
+        588,
+        244
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        598,
+        230,
+        606,
+        252
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "G.Mtr",
+      "bbox": [
+        619,
+        237,
+        657,
+        245
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        675,
+        227,
+        676,
+        254
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "F.mtr",
+      "bbox": [
+        695,
+        237,
+        731,
+        245
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        745,
+        230,
+        754,
+        249
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "UQC",
+      "bbox": [
+        760,
+        237,
+        788,
+        246
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        799,
+        227,
+        800,
+        254
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "RATE",
+      "bbox": [
+        814,
+        237,
+        849,
+        244
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        862,
+        227,
+        863,
+        254
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "AMOUNT",
+      "bbox": [
+        885,
+        237,
+        946,
+        244
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        59,
+        260,
+        63,
+        268
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        81,
+        255,
+        82,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "MONO",
+      "bbox": [
+        88,
+        261,
+        128,
+        269
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NET",
+      "bbox": [
+        134,
+        261,
+        159,
+        269
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "34",
+      "bbox": [
+        163,
+        261,
+        178,
+        269
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        343,
+        255,
+        344,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        412,
+        255,
+        413,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "395",
+      "bbox": [
+        433,
+        261,
+        458,
+        269
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "[o/o425|",
+      "bbox": [
+        484,
+        261,
+        537,
+        269
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        568,
+        261,
+        576,
+        269
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        599,
+        255,
+        600,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3,833.16]",
+      "bbox": [
+        612,
+        255,
+        676,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3,956.00]",
+      "bbox": [
+        688,
+        255,
+        749,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "mR]",
+      "bbox": [
+        767,
+        255,
+        800,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2.00]",
+      "bbox": [
+        830,
+        255,
+        863,
+        273
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "7,912.00",
+      "bbox": [
+        912,
+        261,
+        969,
+        271
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        55,
+        278,
+        93,
+        286
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "....",
+      "bbox": [
+        99,
+        284,
+        116,
+        286
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        558,
+        277,
+        565,
+        285
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "3,956.00",
+      "bbox": [
+        689,
+        277,
+        744,
+        287
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "7,912.00",
+      "bbox": [
+        903,
+        277,
+        969,
+        288
+      ],
+      "page": 0,
+      "label": "SUBTOTAL"
+    },
+    {
+      "text": "Sub",
+      "bbox": [
+        651,
+        340,
+        680,
+        348
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        684,
+        340,
+        721,
+        348
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "....",
+      "bbox": [
+        728,
+        346,
+        745,
+        348
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "7,912.00",
+      "bbox": [
+        902,
+        341,
+        968,
+        351
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        53,
+        356,
+        90,
+        365
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        96,
+        356,
+        148,
+        365
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CGST",
+      "bbox": [
+        651,
+        356,
+        688,
+        365
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(+)",
+      "bbox": [
+        693,
+        356,
+        714,
+        367
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2.50",
+      "bbox": [
+        799,
+        358,
+        827,
+        366
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "%",
+      "bbox": [
+        833,
+        358,
+        847,
+        366
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "197.80",
+      "bbox": [
+        924,
+        358,
+        967,
+        366
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        53,
+        373,
+        90,
+        382
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        111,
+        375,
+        114,
+        382
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "KOTAK",
+      "bbox": [
+        122,
+        373,
+        174,
+        382
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BANK",
+      "bbox": [
+        180,
+        373,
+        222,
+        382
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "IFSC",
+      "bbox": [
+        314,
+        373,
+        345,
+        382
+      ],
+      "page": 0,
+      "label": "IFSC_CODE"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        372,
+        375,
+        375,
+        382
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "KKBKO002849",
+      "bbox": [
+        383,
+        373,
+        491,
+        382
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SGST",
+      "bbox": [
+        651,
+        374,
+        687,
+        382
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(+)",
+      "bbox": [
+        692,
+        374,
+        714,
+        385
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2.50",
+      "bbox": [
+        799,
+        374,
+        827,
+        382
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "%",
+      "bbox": [
+        833,
+        374,
+        847,
+        382
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "197.80",
+      "bbox": [
+        924,
+        374,
+        967,
+        382
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "A/c",
+      "bbox": [
+        53,
+        390,
+        77,
+        398
+      ],
+      "page": 0,
+      "label": "ACCOUNT_NUMBER"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        84,
+        390,
+        103,
+        398
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        110,
+        392,
+        113,
+        399
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "8711980918",
+      "bbox": [
+        121,
+        390,
+        218,
+        398
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "Branch",
+      "bbox": [
+        314,
+        389,
+        366,
+        398
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        374,
+        392,
+        377,
+        399
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "KATARGAM",
+      "bbox": [
+        385,
+        390,
+        470,
+        398
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Net",
+      "bbox": [
+        652,
+        390,
+        678,
+        399
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        683,
+        390,
+        744,
+        399
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        750,
+        392,
+        753,
+        399
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "8,308.00",
+      "bbox": [
+        899,
+        390,
+        969,
+        401
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "IN",
+      "bbox": [
+        58,
+        411,
+        70,
+        419
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "WORDS",
+      "bbox": [
+        75,
+        411,
+        125,
+        419
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        132,
+        413,
+        134,
+        419
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Eight",
+      "bbox": [
+        142,
+        411,
+        175,
+        421
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "Thousand",
+      "bbox": [
+        181,
+        411,
+        247,
+        419
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "Three",
+      "bbox": [
+        258,
+        411,
+        299,
+        419
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "Hundred",
+      "bbox": [
+        305,
+        411,
+        364,
+        419
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "And",
+      "bbox": [
+        370,
+        411,
+        396,
+        419
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "Eight",
+      "bbox": [
+        402,
+        411,
+        436,
+        421
+      ],
+      "page": 0,
+      "label": "AMOUNT_IN_WORDS"
+    },
+    {
+      "text": "Only.",
+      "bbox": [
+        441,
+        411,
+        477,
+        421
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Challan",
+      "bbox": [
+        442,
+        524,
+        510,
+        534
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        518,
+        524,
+        580,
+        534
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Pty",
+      "bbox": [
+        57,
+        541,
+        77,
+        551
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Chn",
+      "bbox": [
+        83,
+        541,
+        107,
+        549
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        113,
+        541,
+        129,
+        549
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        145,
+        543,
+        147,
+        549
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        298,
+        541,
+        305,
+        550
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "962.20",
+      "bbox": [
+        344,
+        541,
+        393,
+        550
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "501+550",
+      "bbox": [
+        412,
+        541,
+        480,
+        549
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "W.Chn",
+      "bbox": [
+        57,
+        558,
+        99,
+        566
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        105,
+        558,
+        122,
+        566
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":7",
+      "bbox": [
+        142,
+        558,
+        157,
+        566
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        298,
+        557,
+        306,
+        566
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "956.76",
+      "bbox": [
+        344,
+        557,
+        393,
+        566
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "464+494",
+      "bbox": [
+        412,
+        557,
+        480,
+        566
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Weavers",
+      "bbox": [
+        58,
+        574,
+        113,
+        581
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        142,
+        576,
+        145,
+        581
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "MMJ",
+      "bbox": [
+        151,
+        574,
+        178,
+        581
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        299,
+        573,
+        303,
+        581
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "1,148.00",
+      "bbox": [
+        330,
+        573,
+        393,
+        584
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "529+502",
+      "bbox": [
+        412,
+        573,
+        480,
+        581
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Lot",
+      "bbox": [
+        57,
+        589,
+        77,
+        597
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        84,
+        589,
+        99,
+        597
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2427",
+      "bbox": [
+        150,
+        589,
+        182,
+        597
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        298,
+        589,
+        305,
+        598
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "1,048.00",
+      "bbox": [
+        330,
+        589,
+        393,
+        600
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "502+505",
+      "bbox": [
+        412,
+        589,
+        479,
+        597
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Lot",
+      "bbox": [
+        57,
+        604,
+        77,
+        611
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        84,
+        604,
+        113,
+        611
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        150,
+        606,
+        152,
+        611
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "04-05-2025",
+      "bbox": [
+        159,
+        604,
+        232,
+        611
+      ],
+      "page": 0,
+      "label": "INVOICE_DATE"
+    },
+    {
+      "text": "Quality",
+      "bbox": [
+        56,
+        611,
+        105,
+        630
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        150,
+        620,
+        152,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "MONO",
+      "bbox": [
+        159,
+        618,
+        199,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NET",
+      "bbox": [
+        205,
+        618,
+        230,
+        625
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "34",
+      "bbox": [
+        234,
+        618,
+        249,
+        625
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Sr.",
+      "bbox": [
+        57,
+        631,
+        75,
+        645
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "G.Mtr",
+      "bbox": [
+        110,
+        633,
+        151,
+        641
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "F.Mtr",
+      "bbox": [
+        200,
+        633,
+        239,
+        641
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        67,
+        651,
+        71,
+        660
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "1,354.50",
+      "bbox": [
+        98,
+        651,
+        161,
+        662
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "602+502",
+      "bbox": [
+        180,
+        651,
+        247,
+        660
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        65,
+        667,
+        73,
+        676
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "1,404.00",
+      "bbox": [
+        98,
+        667,
+        161,
+        678
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "500+500+341",
+      "bbox": [
+        180,
+        667,
+        258,
+        676
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        66,
+        684,
+        73,
+        692
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "1,350.00",
+      "bbox": [
+        98,
+        684,
+        161,
+        694
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "513+503",
+      "bbox": [
+        180,
+        683,
+        247,
+        692
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        65,
+        699,
+        73,
+        708
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "990.00",
+      "bbox": [
+        112,
+        699,
+        161,
+        708
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "506+500",
+      "bbox": [
+        179,
+        699,
+        248,
+        710
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        67,
+        715,
+        71,
+        724
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,345.50",
+      "bbox": [
+        98,
+        715,
+        161,
+        726
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "501+500+338",
+      "bbox": [
+        180,
+        715,
+        260,
+        723
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        65,
+        731,
+        73,
+        740
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,354.50",
+      "bbox": [
+        98,
+        731,
+        161,
+        742
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "501+415+160",
+      "bbox": [
+        180,
+        731,
+        260,
+        740
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        66,
+        747,
+        73,
+        755
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,381.50",
+      "bbox": [
+        98,
+        747,
+        161,
+        758
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "500+500",
+      "bbox": [
+        180,
+        747,
+        247,
+        755
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        65,
+        763,
+        73,
+        772
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,017.00",
+      "bbox": [
+        98,
+        763,
+        161,
+        774
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "501+550",
+      "bbox": [
+        180,
+        763,
+        247,
+        771
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        67,
+        779,
+        71,
+        787
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,368.00",
+      "bbox": [
+        98,
+        779,
+        161,
+        790
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "500+500+334",
+      "bbox": [
+        180,
+        778,
+        260,
+        787
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        65,
+        795,
+        73,
+        803
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,003.50",
+      "bbox": [
+        98,
+        795,
+        161,
+        805
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "500+500",
+      "bbox": [
+        180,
+        794,
+        247,
+        803
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3",
+      "bbox": [
+        66,
+        811,
+        73,
+        819
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,399.50",
+      "bbox": [
+        98,
+        811,
+        161,
+        821
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "500+500",
+      "bbox": [
+        180,
+        811,
+        247,
+        819
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "4",
+      "bbox": [
+        65,
+        826,
+        73,
+        835
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1,372.50",
+      "bbox": [
+        98,
+        826,
+        161,
+        837
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "500+500",
+      "bbox": [
+        180,
+        826,
+        247,
+        835
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        67,
+        843,
+        71,
+        851
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "962.20",
+      "bbox": [
+        112,
+        843,
+        161,
+        851
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "515+558",
+      "bbox": [
+        179,
+        842,
+        248,
+        853
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "2",
+      "bbox": [
+        65,
+        858,
+        73,
+        867
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "952.00",
+      "bbox": [
+        112,
+        858,
+        161,
+        867
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "373+501",
+      "bbox": [
+        180,
+        858,
+        245,
+        867
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "—",
+      "bbox": [
+        179,
+        867,
+        248,
+        869
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "21,369.6",
+      "bbox": [
+        324,
+        868,
+        393,
+        879
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "19,261.0",
+      "bbox": [
+        420,
+        868,
+        489,
+        879
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        55,
+        886,
+        94,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Pcs",
+      "bbox": [
+        101,
+        886,
+        125,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        132,
+        888,
+        135,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "8",
+      "bbox": [
+        143,
+        886,
+        151,
+        895
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        295,
+        886,
+        334,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Gr.",
+      "bbox": [
+        341,
+        886,
+        363,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Mtr",
+      "bbox": [
+        370,
+        886,
+        396,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        403,
+        888,
+        406,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "21369.66",
+      "bbox": [
+        414,
+        886,
+        487,
+        895
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        545,
+        886,
+        584,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "F.",
+      "bbox": [
+        591,
+        886,
+        603,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Mtr",
+      "bbox": [
+        610,
+        886,
+        636,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        643,
+        888,
+        646,
+        895
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3956.00",
+      "bbox": [
+        654,
+        886,
+        717,
+        895
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "ONIAN",
+      "bbox": [
+        53,
+        907,
+        96,
+        915
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "For,",
+      "bbox": [
+        772,
+        909,
+        801,
+        920
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BHAVANI",
+      "bbox": [
+        809,
+        909,
+        874,
+        917
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "MILL",
+      "bbox": [
+        881,
+        909,
+        916,
+        917
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "DECA",
+      "bbox": [
+        923,
+        909,
+        963,
+        917
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Authorised",
+      "bbox": [
+        801,
+        945,
+        885,
+        954
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Signatory",
+      "bbox": [
+        891,
+        946,
+        963,
+        957
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Receiver's",
+      "bbox": [
+        89,
+        961,
+        168,
+        970
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Sign",
+      "bbox": [
+        174,
+        961,
+        204,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    }
+  ]
+}

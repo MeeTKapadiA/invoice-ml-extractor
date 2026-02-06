@@ -1,0 +1,2018 @@
+{
+  "source_file": "invoice_004.pdf",
+  "tokens": [
+    {
+      "text": "!\"SHREE",
+      "bbox": [
+        423,
+        32,
+        469,
+        38
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GANESHY",
+      "bbox": [
+        474,
+        32,
+        525,
+        38
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NAMH'",
+      "bbox": [
+        530,
+        32,
+        566,
+        38
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "!!",
+      "bbox": [
+        571,
+        32,
+        575,
+        38
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CHANDNI",
+      "bbox": [
+        327,
+        47,
+        449,
+        61
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "SOFT",
+      "bbox": [
+        458,
+        47,
+        529,
+        61
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SERVICES",
+      "bbox": [
+        538,
+        47,
+        672,
+        61
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "SHOP",
+      "bbox": [
+        218,
+        71,
+        252,
+        78
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "NO:204,LA-CITADEL,NR.CNG",
+      "bbox": [
+        258,
+        71,
+        432,
+        79
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "PUMP,PARVAT",
+      "bbox": [
+        438,
+        71,
+        527,
+        79
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PATIA,MAGOB,SURAT-395010,,",
+      "bbox": [
+        532,
+        71,
+        721,
+        79
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "GUJARAT",
+      "bbox": [
+        726,
+        71,
+        781,
+        80
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "PHONE:(O)",
+      "bbox": [
+        378,
+        86,
+        444,
+        95
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "0261-3500700,72650-77709",
+      "bbox": [
+        449,
+        86,
+        621,
+        94
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "chandnisoftware@gmail.com",
+      "bbox": [
+        409,
+        99,
+        589,
+        109
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GSTIN",
+      "bbox": [
+        47,
+        116,
+        93,
+        124
+      ],
+      "page": 0,
+      "label": "SELLER_GSTIN"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        100,
+        118,
+        102,
+        124
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24AAKPV8888P1ZB",
+      "bbox": [
+        108,
+        116,
+        256,
+        124
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PAN",
+      "bbox": [
+        803,
+        116,
+        833,
+        124
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        840,
+        118,
+        842,
+        124
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "AAKPV8888P",
+      "bbox": [
+        848,
+        116,
+        948,
+        124
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "#",
+      "bbox": [
+        417,
+        140,
+        428,
+        150
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SALE",
+      "bbox": [
+        434,
+        139,
+        486,
+        150
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "TAX",
+      "bbox": [
+        493,
+        139,
+        532,
+        150
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "INVOICE",
+      "bbox": [
+        540,
+        139,
+        620,
+        150
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "#",
+      "bbox": [
+        627,
+        140,
+        638,
+        150
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        43,
+        163,
+        87,
+        171
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        93,
+        163,
+        104,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Receiver/Billed",
+      "bbox": [
+        110,
+        163,
+        209,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "to:",
+      "bbox": [
+        214,
+        164,
+        229,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        376,
+        163,
+        420,
+        171
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        425,
+        163,
+        437,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Consignee/Shipped",
+      "bbox": [
+        443,
+        163,
+        573,
+        174
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "to:",
+      "bbox": [
+        578,
+        164,
+        594,
+        171
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Invoice",
+      "bbox": [
+        709,
+        163,
+        755,
+        171
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Detail",
+      "bbox": [
+        761,
+        163,
+        797,
+        171
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        804,
+        165,
+        805,
+        171
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SHRI",
+      "bbox": [
+        42,
+        177,
+        81,
+        187
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "RAM",
+      "bbox": [
+        88,
+        178,
+        123,
+        186
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "FILAMENT",
+      "bbox": [
+        131,
+        178,
+        214,
+        186
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "SHRI",
+      "bbox": [
+        375,
+        177,
+        414,
+        187
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "RAM",
+      "bbox": [
+        421,
+        178,
+        457,
+        186
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "FILAMENT",
+      "bbox": [
+        464,
+        178,
+        547,
+        186
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Bill",
+      "bbox": [
+        709,
+        177,
+        730,
+        186
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        737,
+        178,
+        758,
+        186
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "2875",
+      "bbox": [
+        810,
+        178,
+        845,
+        186
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "BLOCK",
+      "bbox": [
+        43,
+        198,
+        84,
+        205
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "NO.792",
+      "bbox": [
+        89,
+        198,
+        134,
+        205
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PLOT",
+      "bbox": [
+        140,
+        198,
+        171,
+        205
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "NO.08,",
+      "bbox": [
+        176,
+        198,
+        217,
+        206
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "OPP.ESSAR",
+      "bbox": [
+        222,
+        198,
+        290,
+        205
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PETROL",
+      "bbox": [
+        295,
+        198,
+        342,
+        205
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        357,
+        192,
+        370,
+        209
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BLOCK",
+      "bbox": [
+        376,
+        198,
+        417,
+        205
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "NO.792",
+      "bbox": [
+        422,
+        198,
+        467,
+        205
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PLOT",
+      "bbox": [
+        473,
+        198,
+        504,
+        205
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "NO.08,",
+      "bbox": [
+        509,
+        198,
+        550,
+        206
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "OPP.ESSAR",
+      "bbox": [
+        555,
+        198,
+        623,
+        205
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "PETROL",
+      "bbox": [
+        628,
+        198,
+        675,
+        205
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        689,
+        192,
+        702,
+        209
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Date",
+      "bbox": [
+        709,
+        194,
+        744,
+        203
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "01-10-2024",
+      "bbox": [
+        810,
+        194,
+        904,
+        203
+      ],
+      "page": 0,
+      "label": "INVOICE_DATE"
+    },
+    {
+      "text": "PUMP,B/H",
+      "bbox": [
+        43,
+        211,
+        105,
+        219
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "ANKUR",
+      "bbox": [
+        110,
+        211,
+        154,
+        218
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "SHOPPING",
+      "bbox": [
+        159,
+        211,
+        225,
+        218
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "CENTER,KIM",
+      "bbox": [
+        230,
+        211,
+        305,
+        219
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SURAT",
+      "bbox": [
+        310,
+        211,
+        351,
+        218
+      ],
+      "page": 0,
+      "label": "SELLER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        362,
+        208,
+        369,
+        223
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PUMP,B/H",
+      "bbox": [
+        376,
+        211,
+        438,
+        219
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "ANKUR",
+      "bbox": [
+        443,
+        211,
+        487,
+        218
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SHOPPING",
+      "bbox": [
+        492,
+        211,
+        558,
+        218
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "CENTER,KIM",
+      "bbox": [
+        564,
+        211,
+        638,
+        219
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "SURAT",
+      "bbox": [
+        643,
+        211,
+        684,
+        218
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        695,
+        208,
+        703,
+        223
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Due",
+      "bbox": [
+        709,
+        210,
+        739,
+        218
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Days",
+      "bbox": [
+        746,
+        210,
+        781,
+        221
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Due",
+      "bbox": [
+        709,
+        226,
+        739,
+        235
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Date:",
+      "bbox": [
+        746,
+        226,
+        811,
+        235
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "01-10-2024",
+      "bbox": [
+        822,
+        226,
+        909,
+        235
+      ],
+      "page": 0,
+      "label": "INVOICE_DATE"
+    },
+    {
+      "text": "GSTIN:",
+      "bbox": [
+        42,
+        237,
+        93,
+        245
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24AELFS1378E1ZY",
+      "bbox": [
+        103,
+        237,
+        244,
+        245
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "GSTIN:",
+      "bbox": [
+        376,
+        237,
+        426,
+        245
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24AELFS1378E1ZY",
+      "bbox": [
+        437,
+        237,
+        577,
+        245
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Broker",
+      "bbox": [
+        709,
+        244,
+        760,
+        253
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": ">",
+      "bbox": [
+        810,
+        247,
+        811,
+        253
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "KIM",
+      "bbox": [
+        819,
+        245,
+        845,
+        253
+      ],
+      "page": 0,
+      "label": "CUSTOMER_NAME"
+    },
+    {
+      "text": "Sr",
+      "bbox": [
+        48,
+        273,
+        64,
+        282
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        73,
+        271,
+        79,
+        286
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Items",
+      "bbox": [
+        86,
+        274,
+        124,
+        282
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Name",
+      "bbox": [
+        130,
+        274,
+        169,
+        282
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "HSN",
+      "bbox": [
+        422,
+        273,
+        452,
+        282
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Nos",
+      "bbox": [
+        577,
+        274,
+        605,
+        282
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "QUANTITY",
+      "bbox": [
+        645,
+        271,
+        721,
+        286
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Rate",
+      "bbox": [
+        807,
+        274,
+        838,
+        282
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        899,
+        274,
+        955,
+        282
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1",
+      "bbox": [
+        53,
+        299,
+        57,
+        306
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "|",
+      "bbox": [
+        75,
+        295,
+        81,
+        310
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "PROFESSIONAL",
+      "bbox": [
+        87,
+        299,
+        181,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SERVICE",
+      "bbox": [
+        185,
+        299,
+        235,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "RENDER",
+      "bbox": [
+        240,
+        299,
+        290,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "AS",
+      "bbox": [
+        294,
+        299,
+        309,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "UNDER",
+      "bbox": [
+        314,
+        299,
+        358,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        363,
+        300,
+        364,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "997331",
+      "bbox": [
+        422,
+        299,
+        464,
+        306
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "()",
+      "bbox": [
+        596,
+        295,
+        604,
+        310
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "1.000",
+      "bbox": [
+        689,
+        299,
+        721,
+        306
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3000.000",
+      "bbox": [
+        782,
+        299,
+        838,
+        306
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "3000.00",
+      "bbox": [
+        906,
+        299,
+        955,
+        306
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "SUPPORT",
+      "bbox": [
+        86,
+        312,
+        145,
+        319
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "&",
+      "bbox": [
+        149,
+        312,
+        157,
+        319
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "UPDATION",
+      "bbox": [
+        163,
+        312,
+        228,
+        319
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CHARGES",
+      "bbox": [
+        233,
+        312,
+        292,
+        319
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "OF",
+      "bbox": [
+        297,
+        312,
+        313,
+        319
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "FAS",
+      "bbox": [
+        318,
+        312,
+        339,
+        319
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SOFTWARE",
+      "bbox": [
+        86,
+        325,
+        153,
+        332
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "FROM",
+      "bbox": [
+        159,
+        325,
+        194,
+        332
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(OCT",
+      "bbox": [
+        199,
+        325,
+        229,
+        333
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "24",
+      "bbox": [
+        233,
+        325,
+        247,
+        332
+      ],
+      "page": 0,
+      "label": "ITEM_AMOUNT"
+    },
+    {
+      "text": "TO",
+      "bbox": [
+        252,
+        325,
+        269,
+        332
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SEP",
+      "bbox": [
+        273,
+        325,
+        295,
+        332
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "25)",
+      "bbox": [
+        300,
+        325,
+        318,
+        333
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Totals",
+      "bbox": [
+        50,
+        705,
+        87,
+        713
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "=>",
+      "bbox": [
+        91,
+        707,
+        105,
+        711
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "0",
+      "bbox": [
+        625,
+        706,
+        631,
+        713
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "1.000",
+      "bbox": [
+        677,
+        706,
+        709,
+        713
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3,000.00",
+      "bbox": [
+        906,
+        706,
+        958,
+        714
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Taxable",
+      "bbox": [
+        671,
+        730,
+        719,
+        737
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        723,
+        731,
+        773,
+        737
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        824,
+        732,
+        825,
+        737
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3,000.00",
+      "bbox": [
+        904,
+        731,
+        956,
+        739
+      ],
+      "page": 0,
+      "label": "CGST_AMOUNT"
+    },
+    {
+      "text": "Cgst",
+      "bbox": [
+        672,
+        744,
+        698,
+        753
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "@",
+      "bbox": [
+        703,
+        744,
+        713,
+        752
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "9.00%",
+      "bbox": [
+        718,
+        744,
+        754,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        824,
+        746,
+        825,
+        751
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "270.00",
+      "bbox": [
+        915,
+        744,
+        956,
+        751
+      ],
+      "page": 0,
+      "label": "SGST_AMOUNT"
+    },
+    {
+      "text": "Sgst",
+      "bbox": [
+        672,
+        757,
+        697,
+        766
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "@",
+      "bbox": [
+        701,
+        757,
+        712,
+        764
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "9.00%",
+      "bbox": [
+        717,
+        757,
+        753,
+        764
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "270.00",
+      "bbox": [
+        915,
+        757,
+        956,
+        764
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Net",
+      "bbox": [
+        748,
+        790,
+        777,
+        799
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Amount",
+      "bbox": [
+        782,
+        790,
+        851,
+        799
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        857,
+        792,
+        860,
+        799
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "3,540.00",
+      "bbox": [
+        866,
+        790,
+        938,
+        801
+      ],
+      "page": 0,
+      "label": "NET_TOTAL"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        44,
+        817,
+        81,
+        826
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Details",
+      "bbox": [
+        87,
+        817,
+        138,
+        826
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        145,
+        820,
+        146,
+        826
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "For",
+      "bbox": [
+        658,
+        817,
+        689,
+        828
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CHANDNI",
+      "bbox": [
+        695,
+        817,
+        786,
+        828
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SOFT",
+      "bbox": [
+        794,
+        817,
+        847,
+        828
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SERVICES",
+      "bbox": [
+        853,
+        817,
+        954,
+        828
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Bank",
+      "bbox": [
+        41,
+        839,
+        71,
+        846
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Name",
+      "bbox": [
+        76,
+        839,
+        112,
+        846
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        152,
+        841,
+        153,
+        846
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "HDFC",
+      "bbox": [
+        159,
+        839,
+        192,
+        846
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "BANK",
+      "bbox": [
+        197,
+        839,
+        232,
+        846
+      ],
+      "page": 0,
+      "label": "BANK_NAME"
+    },
+    {
+      "text": "Alc",
+      "bbox": [
+        40,
+        852,
+        59,
+        859
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "No",
+      "bbox": [
+        65,
+        852,
+        81,
+        859
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        152,
+        854,
+        153,
+        859
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "59220000077713",
+      "bbox": [
+        159,
+        852,
+        264,
+        859
+      ],
+      "page": 0,
+      "label": "INVOICE_ID"
+    },
+    {
+      "text": "IFSC",
+      "bbox": [
+        41,
+        865,
+        66,
+        872
+      ],
+      "page": 0,
+      "label": "IFSC_CODE"
+    },
+    {
+      "text": "Code",
+      "bbox": [
+        71,
+        864,
+        102,
+        872
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        152,
+        867,
+        153,
+        872
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "HDFC0001684",
+      "bbox": [
+        159,
+        865,
+        246,
+        872
+      ],
+      "page": 0,
+      "label": "IFSC_CODE"
+    },
+    {
+      "text": "Signature",
+      "bbox": [
+        714,
+        864,
+        787,
+        876
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "of",
+      "bbox": [
+        794,
+        864,
+        809,
+        873
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "authorized",
+      "bbox": [
+        814,
+        864,
+        896,
+        873
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "person",
+      "bbox": [
+        903,
+        867,
+        955,
+        876
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Branch",
+      "bbox": [
+        41,
+        878,
+        84,
+        885
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": ":",
+      "bbox": [
+        152,
+        880,
+        153,
+        885
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "DABHOLI,SURAT-395004",
+      "bbox": [
+        159,
+        878,
+        311,
+        886
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "This",
+      "bbox": [
+        201,
+        966,
+        226,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Document",
+      "bbox": [
+        231,
+        966,
+        295,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "is",
+      "bbox": [
+        300,
+        966,
+        308,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "generated",
+      "bbox": [
+        313,
+        966,
+        375,
+        975
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "by",
+      "bbox": [
+        381,
+        966,
+        395,
+        975
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "CHANDNI",
+      "bbox": [
+        399,
+        966,
+        458,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "SOFTWARE",
+      "bbox": [
+        463,
+        966,
+        530,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Mobile",
+      "bbox": [
+        536,
+        966,
+        577,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "Application",
+      "bbox": [
+        581,
+        966,
+        650,
+        975
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "(iOS",
+      "bbox": [
+        655,
+        966,
+        679,
+        975
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "-",
+      "bbox": [
+        684,
+        970,
+        687,
+        971
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "V2.34).",
+      "bbox": [
+        691,
+        966,
+        732,
+        975
+      ],
+      "page": 0,
+      "label": "O"
+    },
+    {
+      "text": "aval",
+      "bbox": [
+        940,
+        966,
+        956,
+        973
+      ],
+      "page": 0,
+      "label": "O"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.env.local
+*.local
+
+# ML / checkpoints (large files)
+checkpoints/
+runs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Data (optional: remove next 2 lines to include sample PDFs)
+data/annotations/*.pdf
+data/images/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

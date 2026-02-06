@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InvoiceAnnotation",
+  "description": "Per-invoice annotation for ML training. One JSON file per invoice (same base name as image/PDF).",
+  "type": "object",
+  "required": ["tokens"],
+  "properties": {
+    "source_file": {
+      "type": "string",
+      "description": "Original image or PDF filename (e.g. invoice_001.pdf)"
+    },
+    "tokens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "bbox"],
+        "properties": {
+          "text": { "type": "string" },
+          "bbox": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "[x1, y1, x2, y2] in pixel or 0-1000 normalized coordinates"
+          },
+          "page": { "type": "integer", "default": 0 },
+          "label": {
+            "type": "string",
+            "enum": [
+              "O",
+              "INVOICE_ID", "INVOICE_DATE", "CUSTOMER_NAME", "CUSTOMER_ADDRESS", "CUSTOMER_GSTIN",
+              "SELLER_NAME", "SELLER_GSTIN", "SUBTOTAL", "CGST_AMOUNT", "SGST_AMOUNT", "IGST_AMOUNT",
+              "NET_TOTAL", "AMOUNT_IN_WORDS", "BANK_NAME", "ACCOUNT_NUMBER", "IFSC_CODE",
+              "ITEM_DESCRIPTION", "ITEM_HSN", "ITEM_QTY", "ITEM_RATE", "ITEM_AMOUNT"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

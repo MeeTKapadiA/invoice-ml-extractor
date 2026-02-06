@@ -1,0 +1,21 @@
+{
+  "source_file": "sample_invoice_001.png",
+  "tokens": [
+    { "text": "INV-2773", "bbox": [50, 30, 180, 55], "page": 0, "label": "INVOICE_ID" },
+    { "text": "SIDHARTH", "bbox": [50, 80, 120, 98], "page": 0, "label": "SELLER_NAME" },
+    { "text": "FOOD", "bbox": [50, 100, 90, 118], "page": 0, "label": "SELLER_NAME" },
+    { "text": "PRODUCT", "bbox": [50, 118, 130, 136], "page": 0, "label": "SELLER_NAME" },
+    { "text": "CHUNILAL", "bbox": [350, 80, 420, 98], "page": 0, "label": "CUSTOMER_NAME" },
+    { "text": "UTTAMRAM", "bbox": [350, 98, 430, 116], "page": 0, "label": "CUSTOMER_NAME" },
+    { "text": "GANDHI", "bbox": [350, 116, 410, 134], "page": 0, "label": "CUSTOMER_NAME" },
+    { "text": "01/12/2024", "bbox": [500, 30, 580, 55], "page": 0, "label": "INVOICE_DATE" },
+    { "text": "6,287.00", "bbox": [520, 380, 580, 400], "page": 0, "label": "NET_TOTAL" },
+    { "text": "Six", "bbox": [50, 420, 80, 438], "page": 0, "label": "AMOUNT_IN_WORDS" },
+    { "text": "Thousand", "bbox": [82, 420, 150, 438], "page": 0, "label": "AMOUNT_IN_WORDS" },
+    { "text": "Two", "bbox": [152, 420, 180, 438], "page": 0, "label": "AMOUNT_IN_WORDS" },
+    { "text": "Hundred", "bbox": [182, 420, 240, 438], "page": 0, "label": "AMOUNT_IN_WORDS" },
+    { "text": "Eighty", "bbox": [242, 420, 290, 438], "page": 0, "label": "AMOUNT_IN_WORDS" },
+    { "text": "Seven", "bbox": [292, 420, 330, 438], "page": 0, "label": "AMOUNT_IN_WORDS" },
+    { "text": "Only", "bbox": [332, 420, 360, 438], "page": 0, "label": "AMOUNT_IN_WORDS" }
+  ]
+}
